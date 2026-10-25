@@ -1,8 +1,8 @@
 # elvyenergy.com
 
-Elvy's marketing website. The code lives in a private company repo, so this is a write-up of how it's built. The design system itself is public: [elvyenergy.com/design-system](https://www.elvyenergy.com/design-system)
+Elvy's marketing website. The code lives in a private company repo, so this is a write-up of how it's built. It is a website marketing runs without a developer queue: marketing ships the site itself, and since launch on 10 July it converts 4.5× better than the old site. The design system itself is public: [elvyenergy.com/design-system](https://www.elvyenergy.com/design-system)
 
-<img src="assets/elvy-hero.webp" alt="elvyenergy.com: 4.5× conversion, run as code" width="100%">
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/elvy-hero.webp"><img src="assets/elvy-hero-light.webp" alt="elvyenergy.com: marketing ships the site itself" width="100%"></picture>
 
 ## From Figma to code
 
@@ -30,4 +30,6 @@ Every change goes through one gate: formatting, linting (including the design-sy
 - An onboarding flow with Swedish address autocomplete that can look up details about the house, so customers don't have to type them in
 - Transactional emails built with React Email
 
-Stack: Next.js (App Router), React 19, TypeScript, Tailwind v4, next-intl, Vercel.
+Stack: Next.js (App Router), React 19, TypeScript, Tailwind v4, next-intl, React Email, Vercel.
+
+More on how I work: [github.com/johanmatsgard](https://github.com/johanmatsgard#elvyenergycom-a-website-marketing-runs-without-a-developer-queue)
