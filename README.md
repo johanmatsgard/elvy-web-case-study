@@ -2,6 +2,8 @@
 
 Elvy's marketing website. The code lives in a private company repo, so this is a write-up of how it's built. The design system itself is public: [elvyenergy.com/design-system](https://www.elvyenergy.com/design-system)
 
+<img src="assets/elvy-hero.webp" alt="elvyenergy.com: 4.5× conversion, run as code" width="100%">
+
 ## From Figma to code
 
 Made in Figma first: the design system, then mockups of the site built from it. That system was then translated into code as tokens (colors, type, spacing, radii, shadows) and components that pull from them, each with enough parameters that new pages can be put together without new styling.
