@@ -1,6 +1,6 @@
 # elvyenergy.com
 
-Elvy's marketing website. The code lives in a private company repo, so this is a write-up of how it's built. It is a website marketing runs without a developer queue: marketing ships the site itself, and since launch on 10 July it converts 4.5× better than the old site. The design system itself is public: [elvyenergy.com/design-system](https://www.elvyenergy.com/design-system)
+Elvy's marketing website. The code lives in a private company repo, so this is a write-up of how it's built. It is a website marketing runs without a developer queue: marketing ships the site itself, and since launch on 10 July it converts 4.8× better than the old site. The design system itself is public: [elvyenergy.com/design-system](https://www.elvyenergy.com/design-system)
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/elvy-hero.webp"><img src="assets/elvy-hero-light.webp" alt="elvyenergy.com: marketing ships the site itself" width="100%"></picture>
 
