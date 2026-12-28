@@ -1,35 +1,57 @@
-# elvyenergy.com
+<a href="https://johanmatsgard.com/work/elvyenergy/"><picture><source media="(max-width: 600px)" srcset="assets/elvyenergy-phone.jpg"><img src="assets/elvyenergy.jpg" alt="elvyenergy.com and its front page: a house with solar panels seen from above" width="100%"></picture></a>
 
-Elvy's marketing website. The code lives in a private company repo, so this is a write-up of how it's built. It is a website marketing runs without a developer queue: marketing ships the site itself, and since launch on 10 July it converts 4.8× better than the old site. The design system itself is public: [elvyenergy.com/design-system](https://www.elvyenergy.com/design-system)
+**A website marketing ships itself.** No developer queue. No admin panel.
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/elvy-hero.webp"><img src="assets/elvy-hero-light.webp" alt="elvyenergy.com: marketing ships the site itself" width="100%"></picture>
+I lead marketing at Elvy, and I built elvyenergy.com with AI agents. The code is private, so this is a write-up.
 
-## From Figma to code
+## 4.8× as many visitors ask for a price
 
-Made in Figma first: the design system, then mockups of the site built from it. That system was then translated into code as tokens (colors, type, spacing, radii, shadows) and components that pull from them, each with enough parameters that new pages can be put together without new styling.
+The new website went live on 10 July 2026. The number compares December on the new website with March on the old one.
 
-## Styling is never invented
+## The front page, before and after
 
-All tokens live in one file. A script turns them into the Tailwind theme, and the generated CSS is committed but never edited by hand. Components can only use token-backed classes, and a custom lint rule blocks arbitrary values, so nobody, person or model, can slip in a one-off color or margin.
+| Before | After |
+|---|---|
+| <img src="assets/before.jpg" alt="The old front page: a photograph, a headline and a contact form with three fields"> | <img src="assets/after.jpg" alt="The new front page: a house with solar panels seen from above, and one field for your address"> |
+| A form to fill in, and a price within 24 hours. | One field for your address, and a price in about five minutes. |
 
-The design system page on the live site renders the actual components, so the documentation always matches production.
+The website looks up the house, so you don’t have to type.
 
-## No CMS
+## The website has no admin panel
 
-There's no admin panel. Content is edited by talking to an AI coding agent (for example Claude Code): you describe the change and drop in any images, and it edits the right file, uploads the images and opens a pull request with a preview link. Nothing goes live on its own. Once the preview has been reviewed and the checks pass, content changes ship automatically, usually within minutes.
+You describe the change to an AI agent, and drop in the pictures.
 
-Since the site is plain code with strict rules, it isn't tied to one tool. When a better model comes out, it can start working on the site right away.
+1. The agent finds the right place, makes the change and shows a preview.
+2. The checks run: tests, design rules, contrast.
+3. A person looks at the preview and says yes.
+4. The change goes live, usually within minutes.
 
-## Checks
+If a check fails, nothing ships.
 
-Every change goes through one gate: formatting, linting (including the design-system rule), type checking, tests, and a check that generated files haven't drifted from the tokens. There are also accessibility checks for contrast and document structure.
+**Half of the last hundred updates of 2026 were tested and approved within 18 minutes.** From June to December the website got more than 2,300 changes, by everybody who works in it.
 
-## Also in there
+## Who may change what
 
-- Swedish and English versions of every page
-- An onboarding flow with Swedish address autocomplete that can look up details about the house, so customers don't have to type them in
-- Transactional emails built with React Email
+| What | Who |
+|---|---|
+| Words and pictures | Everybody in marketing, through an AI agent |
+| Colours, type and building blocks | Only me |
+| The yes that puts it live | A trusted few |
 
-Stack: Next.js (App Router), React 19, TypeScript, Tailwind v4, next-intl, React Email, Vercel.
+## Every colour and size comes from one file
 
-More on how I work: [github.com/johanmatsgard](https://github.com/johanmatsgard#elvyenergycom-a-website-marketing-runs-without-a-developer-queue)
+Designed in Figma first: the design system, then the pages. Then turned into code.
+
+Nobody, person or AI, can slip in a colour of their own. A rule stops anything that isn’t in the file. That is what makes it safe to let AI agents build.
+
+## Everybody should be able to read it
+
+The colours follow the strictest level for contrast in the international guidelines. That is tested on every change. Every page is in Swedish and English.
+
+## It isn’t tied to one AI
+
+The website is plain code with strict rules. When a better model comes out, it can start working the same day.
+
+---
+
+[See elvyenergy.com](https://www.elvyenergy.com/) · [More about the website](https://johanmatsgard.com/work/elvyenergy/) · [My GitHub profile](https://github.com/johanmatsgard)
