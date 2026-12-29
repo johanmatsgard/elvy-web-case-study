@@ -36,7 +36,7 @@ If a check fails, nothing ships.
 |---|---|
 | Words and pictures | Everybody in marketing, through an AI agent |
 | Colours, type and building blocks | Only me |
-| The yes that puts it live | A trusted few |
+| The yes that puts it live | Only me |
 
 ## Every colour and size comes from one file
 
